@@ -1,0 +1,94 @@
+
+================================================================
+TARGETING STRATEGY MEMO
+
+TO:      Vinorama Marketing & Growth Team
+FROM:    Analytics Division
+DATE:    Q4 2023 Segmentation Analysis
+RE:      Customer Segment Strategy & Budget Allocation
+================================================================
+
+EXECUTIVE SUMMARY
+
+Analysis of 4,000 customers across 3 years of transaction
+history identifies 5 behavioral segments with dramatically
+different lifetime values. Two segments — Champions and Loyal
+Customers — represent 31.7% of the customer base but drive
+69.1% of projected 12-month revenue. Current uniform marketing
+spend is leaving significant value on the table.
+
+----------------------------------------------------------------
+SEGMENT OVERVIEW
+
+Segment          Customers   Avg LTV    % of Total LTV
+--------         ---------   -------    --------------
+Champions              232   $5,507          23.9%
+Loyal Customers        941   $2,568          45.2%
+At Risk              2,123   $1,007          27.1%
+New Customers          520     $320           3.1%
+Lost                   184     $223           0.7%
+
+----------------------------------------------------------------
+RECOMMENDED ACTIONS BY SEGMENT
+
+CHAMPIONS (232 customers — protect at all costs)
+Strategy: Retention + exclusivity
+- Offer VIP early access to new wine releases
+- Personal outreach from sommelier team (high-touch)
+- Annual loyalty reward (free case or tasting event)
+- Do NOT discount — they buy at full price already
+- Budget: High CAC justified; avg LTV $5,507
+
+LOYAL CUSTOMERS (941 customers — grow their share of wallet)
+Strategy: Upsell to higher price points
+- These customers buy regularly but at lower AOV than Champions
+- Test premium tier subscription ($150/month vs $110)
+- Bundle offers: "buy 6, get curator's pick free"
+- Goal: move 20% of Loyal into Champions tier within 12 months
+- Budget: Medium-high; 45% of LTV comes from this segment
+
+AT RISK (2,123 customers — win back the winnable)
+Strategy: Re-engagement with time-limited offer
+- Large segment, moderate LTV — not all worth saving
+- Target the top 30% by RFM score with win-back campaign
+- Offer: "We miss you — 15% off your next order"
+- Do not spend on bottom 70% — marginal return too low
+- Budget: Low per customer; focus on top RFM scorers only
+
+NEW CUSTOMERS (520 customers — convert to repeat buyers)
+Strategy: Second purchase is everything
+- 706 one-time buyers exist in dataset — reduce this number
+- First 30 days are critical: trigger onboarding sequence
+- Personalized follow-up based on first order (red/white/rosé)
+- Goal: 35% second-purchase rate within 60 days
+- Budget: Medium; acquisition already spent, now nurture
+
+LOST (184 customers — do not invest)
+Strategy: Suppress from paid campaigns
+- Average LTV $223, recency 306+ days
+- Cost of reacquisition exceeds expected return
+- Remove from paid retargeting audiences immediately
+- Only contact via low-cost email (1-2x per quarter max)
+
+----------------------------------------------------------------
+BUDGET REALLOCATION RECOMMENDATION
+
+Current state (assumed): Uniform spend across all customers
+Recommended state:
+
+  Champions:       25% of retention budget  (5.8% of customers)
+  Loyal:           40% of retention budget  (23.5% of customers)
+  At Risk (top):   25% of retention budget  (15% of customers)
+  New Customers:   10% of retention budget  (13% of customers)
+  Lost:             0% of retention budget  (4.6% of customers)
+
+Expected outcome: 15-20% improvement in blended retention ROI
+by concentrating spend on highest-LTV segments.
+
+----------------------------------------------------------------
+PROJECTED 12-MONTH PORTFOLIO VALUE
+
+Total projected LTV (repeat customers): $5,342,264
+Champions + Loyal share:                69.1%
+
+================================================================
