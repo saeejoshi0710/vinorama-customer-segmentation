@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "gen-ai-use": {
+      "source": "PicsArt/gen-ai-skills",
+      "sourceType": "github",
+      "skillPath": "gen-ai-use/SKILL.md",
+      "computedHash": "611a6bb0c74874e736c4422d444bf6e5e51f82ab25136079d38ae668cae333ff"
+    }
+  }
+}
